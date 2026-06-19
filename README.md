@@ -6,6 +6,7 @@ A lightweight, responsive, and completely self-contained **Klondike Solitaire** 
 
 ## 🚀 Quick Start / How to Run
 
+[click here](https://gopilakshmanan.github.io/AI-Solitary/)
 Since the game is entirely contained within a single file, deploying it is trivial:
 
 1. **Save the Code:** Copy the game's HTML code and save it locally as `solitaire.html`.
